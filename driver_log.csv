@@ -1,0 +1,610 @@
+Timestamp,EAR_Value,Eye_Status,Yaw_Ratio,Head_Status
+0.03,0.594,Open,0.158,Looking Left
+0.04,0.491,Open,0.171,Looking Left
+0.05,0.38,Open,0.326,Looking Left
+0.07,0.449,Open,0.26,Looking Left
+0.08,0.326,Open,0.286,Looking Left
+0.1,0.179,Closed (Danger),0.267,Looking Left
+0.11,0.176,Closed (Danger),0.341,Looking Left
+0.13,0.197,Closed (Danger),0.245,Looking Left
+0.15,0.233,Closed (Danger),0.22,Looking Left
+0.16,0.272,Open,0.268,Looking Left
+0.18,0.249,Closed (Danger),0.222,Looking Left
+0.19,0.341,Open,0.271,Looking Left
+0.21,0.32,Open,0.277,Looking Left
+0.22,0.339,Open,0.289,Looking Left
+0.24,0.232,Closed (Danger),0.273,Looking Left
+0.26,0.226,Closed (Danger),0.266,Looking Left
+0.27,0.244,Closed (Danger),0.262,Looking Left
+0.29,0.323,Open,0.289,Looking Left
+0.3,0.324,Open,0.335,Looking Left
+0.32,0.332,Open,0.368,Looking Left
+0.34,0.328,Open,0.404,Looking Left
+0.35,0.293,Open,0.443,Looking Left
+0.37,0.281,Open,0.477,Looking Left
+0.39,0.326,Open,0.592,Looking Left
+0.4,0.309,Open,0.692,Forward
+0.42,0.193,Closed (Danger),0.838,Forward
+0.43,0.337,Open,0.987,Forward
+0.45,0.391,Open,1.131,Forward
+0.46,0.361,Open,1.192,Forward
+0.48,0.374,Open,1.243,Forward
+0.49,0.324,Open,1.225,Forward
+0.51,0.372,Open,1.269,Forward
+0.52,0.376,Open,1.293,Forward
+0.54,0.382,Open,1.354,Forward
+0.55,0.352,Open,1.361,Forward
+0.57,0.35,Open,1.464,Forward
+0.59,0.381,Open,1.532,Looking Right
+0.6,0.383,Open,1.815,Looking Right
+0.62,0.352,Open,2.226,Looking Right
+0.63,0.334,Open,2.528,Looking Right
+0.65,0.33,Open,2.565,Looking Right
+0.66,0.286,Open,2.1,Looking Right
+0.67,0.297,Open,1.709,Looking Right
+0.68,0.327,Open,1.259,Forward
+0.69,0.432,Open,1.05,Forward
+0.71,0.381,Open,0.873,Forward
+0.72,0.324,Open,0.756,Forward
+0.74,0.35,Open,0.708,Forward
+0.75,0.313,Open,0.677,Forward
+0.77,0.302,Open,0.659,Forward
+0.79,0.29,Open,0.653,Forward
+0.8,0.275,Open,0.635,Forward
+0.82,0.277,Open,0.606,Forward
+0.83,0.242,Closed (Danger),0.605,Forward
+0.85,0.203,Closed (Danger),0.581,Looking Left
+0.86,0.21,Closed (Danger),0.551,Looking Left
+0.88,0.24,Closed (Danger),0.494,Looking Left
+0.89,0.302,Open,0.448,Looking Left
+0.91,0.319,Open,0.399,Looking Left
+0.92,0.341,Open,0.384,Looking Left
+0.94,0.372,Open,0.378,Looking Left
+0.96,0.34,Open,0.417,Looking Left
+0.97,0.303,Open,0.386,Looking Left
+0.99,0.283,Open,0.345,Looking Left
+1.0,0.359,Open,0.414,Looking Left
+1.02,0.28,Open,0.552,Looking Left
+1.03,0.201,Closed (Danger),0.431,Looking Left
+1.05,0.323,Open,0.395,Looking Left
+1.07,0.291,Open,0.504,Looking Left
+1.08,0.316,Open,0.527,Looking Left
+1.09,0.333,Open,0.529,Looking Left
+1.1,0.374,Open,0.616,Forward
+1.11,0.401,Open,0.621,Forward
+1.13,0.327,Open,0.661,Forward
+1.14,0.344,Open,0.647,Forward
+1.16,0.349,Open,0.62,Forward
+1.17,0.376,Open,0.605,Forward
+1.19,0.384,Open,0.634,Forward
+1.2,0.347,Open,0.467,Looking Left
+1.22,0.367,Open,0.451,Looking Left
+1.24,0.294,Open,0.562,Looking Left
+1.25,0.343,Open,0.531,Looking Left
+1.27,0.166,Closed (Danger),0.539,Looking Left
+1.28,0.321,Open,0.485,Looking Left
+1.3,0.347,Open,0.427,Looking Left
+1.32,0.382,Open,0.422,Looking Left
+1.33,0.402,Open,0.44,Looking Left
+1.35,0.452,Open,0.363,Looking Left
+1.36,0.486,Open,0.35,Looking Left
+1.38,0.524,Open,0.283,Looking Left
+1.39,0.464,Open,0.29,Looking Left
+1.41,0.434,Open,0.356,Looking Left
+1.43,0.386,Open,0.351,Looking Left
+1.44,0.314,Open,0.433,Looking Left
+1.46,0.224,Closed (Danger),0.44,Looking Left
+1.47,0.216,Closed (Danger),0.477,Looking Left
+1.49,0.236,Closed (Danger),0.461,Looking Left
+1.5,0.22,Closed (Danger),0.458,Looking Left
+1.52,0.221,Closed (Danger),0.495,Looking Left
+1.54,0.235,Closed (Danger),0.552,Looking Left
+1.55,0.209,Closed (Danger),0.544,Looking Left
+1.57,0.233,Closed (Danger),0.537,Looking Left
+1.58,0.237,Closed (Danger),0.536,Looking Left
+1.6,0.254,Open,0.532,Looking Left
+1.61,0.225,Closed (Danger),0.528,Looking Left
+1.63,0.238,Closed (Danger),0.541,Looking Left
+1.64,0.276,Open,0.561,Looking Left
+1.66,0.257,Open,0.554,Looking Left
+1.67,0.296,Open,0.552,Looking Left
+1.69,0.295,Open,0.535,Looking Left
+1.7,0.323,Open,0.525,Looking Left
+1.72,0.325,Open,0.519,Looking Left
+1.74,0.298,Open,0.511,Looking Left
+1.75,0.296,Open,0.511,Looking Left
+1.77,0.292,Open,0.514,Looking Left
+1.78,0.285,Open,0.511,Looking Left
+1.8,0.273,Open,0.523,Looking Left
+1.81,0.26,Open,0.499,Looking Left
+1.83,0.279,Open,0.505,Looking Left
+1.84,0.281,Open,0.478,Looking Left
+1.86,0.263,Open,0.487,Looking Left
+1.88,0.25,Open,0.47,Looking Left
+1.89,0.298,Open,0.483,Looking Left
+1.91,0.27,Open,0.488,Looking Left
+1.92,0.267,Open,0.498,Looking Left
+1.92,0.276,Open,0.519,Looking Left
+1.94,0.296,Open,0.543,Looking Left
+1.95,0.305,Open,0.558,Looking Left
+1.97,0.282,Open,0.575,Looking Left
+1.99,0.301,Open,0.62,Forward
+2.0,0.309,Open,0.645,Forward
+2.02,0.332,Open,0.601,Forward
+2.03,0.286,Open,0.562,Looking Left
+2.05,0.247,Closed (Danger),0.553,Looking Left
+2.05,0.235,Closed (Danger),0.582,Looking Left
+2.06,0.204,Closed (Danger),0.601,Forward
+2.08,0.227,Closed (Danger),0.591,Looking Left
+2.09,0.24,Closed (Danger),0.59,Looking Left
+2.11,0.25,Open,0.619,Forward
+2.12,0.223,Closed (Danger),0.621,Forward
+2.14,0.239,Closed (Danger),0.625,Forward
+2.16,0.151,Closed (Danger),0.61,Forward
+2.17,0.299,Open,0.651,Forward
+2.19,0.256,Open,0.575,Looking Left
+2.2,0.296,Open,0.579,Looking Left
+2.21,0.292,Open,0.576,Looking Left
+2.22,0.29,Open,0.588,Looking Left
+2.23,0.321,Open,0.587,Looking Left
+2.25,0.335,Open,0.547,Looking Left
+2.26,0.301,Open,0.554,Looking Left
+2.28,0.325,Open,0.521,Looking Left
+2.3,0.298,Open,0.523,Looking Left
+2.31,0.28,Open,0.508,Looking Left
+2.33,0.22,Closed (Danger),0.521,Looking Left
+2.35,0.229,Closed (Danger),0.528,Looking Left
+2.36,0.201,Closed (Danger),0.569,Looking Left
+2.38,0.18,Closed (Danger),0.567,Looking Left
+2.39,0.157,Closed (Danger),0.565,Looking Left
+2.41,0.186,Closed (Danger),0.569,Looking Left
+2.42,0.157,Closed (Danger),0.556,Looking Left
+2.44,0.177,Closed (Danger),0.559,Looking Left
+2.45,0.203,Closed (Danger),0.563,Looking Left
+2.47,0.216,Closed (Danger),0.554,Looking Left
+2.49,0.165,Closed (Danger),0.539,Looking Left
+2.5,0.224,Closed (Danger),0.521,Looking Left
+2.52,0.22,Closed (Danger),0.522,Looking Left
+2.53,0.256,Open,0.512,Looking Left
+2.56,0.255,Open,0.516,Looking Left
+2.56,0.261,Open,0.53,Looking Left
+2.57,0.26,Open,0.536,Looking Left
+2.58,0.258,Open,0.532,Looking Left
+2.59,0.246,Closed (Danger),0.536,Looking Left
+2.61,0.266,Open,0.524,Looking Left
+2.63,0.229,Closed (Danger),0.539,Looking Left
+2.64,0.158,Closed (Danger),0.599,Looking Left
+2.66,0.244,Closed (Danger),0.604,Forward
+2.67,0.139,Closed (Danger),0.657,Forward
+2.69,0.121,Closed (Danger),0.675,Forward
+2.71,0.165,Closed (Danger),0.683,Forward
+2.72,0.14,Closed (Danger),0.672,Forward
+2.74,0.2,Closed (Danger),0.678,Forward
+2.75,0.215,Closed (Danger),0.685,Forward
+2.77,0.209,Closed (Danger),0.661,Forward
+2.79,0.212,Closed (Danger),0.608,Forward
+2.8,0.237,Closed (Danger),0.56,Looking Left
+2.82,0.294,Open,0.54,Looking Left
+2.83,0.265,Open,0.457,Looking Left
+2.85,0.307,Open,0.439,Looking Left
+2.86,0.313,Open,0.391,Looking Left
+2.88,0.332,Open,0.381,Looking Left
+2.89,0.242,Closed (Danger),0.462,Looking Left
+2.91,0.347,Open,0.46,Looking Left
+2.92,0.326,Open,0.455,Looking Left
+2.94,0.335,Open,0.485,Looking Left
+2.95,0.343,Open,0.457,Looking Left
+2.97,0.331,Open,0.459,Looking Left
+2.98,0.344,Open,0.468,Looking Left
+3.0,0.254,Open,0.469,Looking Left
+3.02,0.294,Open,0.516,Looking Left
+3.03,0.281,Open,0.584,Looking Left
+3.05,0.302,Open,0.611,Forward
+3.06,0.277,Open,0.658,Forward
+3.08,0.313,Open,0.681,Forward
+3.09,0.28,Open,0.703,Forward
+3.11,0.286,Open,0.732,Forward
+3.13,0.194,Closed (Danger),0.69,Forward
+3.14,0.212,Closed (Danger),0.643,Forward
+3.16,0.288,Open,0.621,Forward
+3.17,0.286,Open,0.605,Forward
+3.19,0.31,Open,0.609,Forward
+3.2,0.408,Open,0.519,Looking Left
+3.22,0.444,Open,0.482,Looking Left
+3.24,0.415,Open,0.458,Looking Left
+3.25,0.443,Open,0.393,Looking Left
+3.27,0.442,Open,0.38,Looking Left
+3.28,0.377,Open,0.395,Looking Left
+3.3,0.318,Open,0.313,Looking Left
+3.31,0.243,Closed (Danger),0.304,Looking Left
+3.33,0.242,Closed (Danger),0.326,Looking Left
+3.34,0.216,Closed (Danger),0.418,Looking Left
+3.36,0.146,Closed (Danger),0.491,Looking Left
+3.37,0.162,Closed (Danger),0.53,Looking Left
+3.39,0.323,Open,0.644,Forward
+3.4,0.383,Open,0.864,Forward
+3.42,0.332,Open,1.159,Forward
+3.44,0.352,Open,1.284,Forward
+3.45,0.353,Open,1.518,Looking Right
+3.47,0.353,Open,1.534,Looking Right
+3.48,0.332,Open,1.431,Forward
+3.5,0.328,Open,1.344,Forward
+3.51,0.36,Open,1.07,Forward
+3.53,0.316,Open,0.91,Forward
+3.55,0.325,Open,0.765,Forward
+3.56,0.333,Open,0.613,Forward
+3.58,0.334,Open,0.485,Looking Left
+3.59,0.458,Open,0.462,Looking Left
+3.61,0.398,Open,0.395,Looking Left
+3.62,0.456,Open,0.37,Looking Left
+3.64,0.326,Open,0.325,Looking Left
+3.65,0.39,Open,0.213,Looking Left
+3.67,0.393,Open,0.25,Looking Left
+3.69,0.0,Open,1.0,Forward
+3.7,0.786,Open,0.305,Looking Left
+3.72,0.995,Open,0.292,Looking Left
+3.73,0.583,Open,0.266,Looking Left
+3.75,0.61,Open,0.35,Looking Left
+3.77,0.425,Open,0.376,Looking Left
+3.78,0.0,Open,1.0,Forward
+3.8,0.0,Open,1.0,Forward
+3.82,0.0,Open,1.0,Forward
+3.83,0.526,Open,0.358,Looking Left
+3.84,0.654,Open,0.133,Looking Left
+3.86,0.582,Open,0.119,Looking Left
+3.87,0.41,Open,0.286,Looking Left
+3.89,0.326,Open,0.411,Looking Left
+3.91,0.253,Open,0.598,Looking Left
+3.92,0.354,Open,0.828,Forward
+3.94,0.307,Open,1.103,Forward
+3.95,0.342,Open,1.223,Forward
+3.97,0.399,Open,1.275,Forward
+3.99,0.309,Open,1.235,Forward
+4.0,0.281,Open,1.173,Forward
+4.02,0.29,Open,1.23,Forward
+4.04,0.307,Open,1.105,Forward
+4.05,0.316,Open,1.109,Forward
+4.06,0.329,Open,1.118,Forward
+4.08,0.459,Open,0.888,Forward
+4.09,0.322,Open,0.791,Forward
+4.11,0.296,Open,0.619,Forward
+4.12,0.305,Open,0.509,Looking Left
+4.14,0.313,Open,0.402,Looking Left
+4.15,0.284,Open,0.351,Looking Left
+4.17,0.334,Open,0.294,Looking Left
+4.19,0.355,Open,0.246,Looking Left
+4.2,0.385,Open,0.23,Looking Left
+4.22,0.504,Open,0.247,Looking Left
+4.23,0.563,Open,0.274,Looking Left
+4.25,0.486,Open,0.318,Looking Left
+4.26,0.337,Open,0.394,Looking Left
+4.28,0.336,Open,0.479,Looking Left
+4.3,0.365,Open,0.487,Looking Left
+4.31,0.363,Open,0.513,Looking Left
+4.32,0.417,Open,0.51,Looking Left
+4.34,0.392,Open,0.479,Looking Left
+4.36,0.428,Open,0.482,Looking Left
+4.37,0.451,Open,0.389,Looking Left
+4.39,0.422,Open,0.299,Looking Left
+4.4,0.407,Open,0.298,Looking Left
+4.42,0.394,Open,0.396,Looking Left
+4.44,0.347,Open,0.506,Looking Left
+4.45,0.353,Open,0.555,Looking Left
+4.47,0.26,Open,0.628,Forward
+4.49,0.211,Closed (Danger),0.684,Forward
+4.5,0.221,Closed (Danger),0.767,Forward
+4.51,0.29,Open,0.85,Forward
+4.53,0.364,Open,0.916,Forward
+4.55,0.326,Open,1.029,Forward
+4.56,0.243,Closed (Danger),1.094,Forward
+4.58,0.316,Open,1.158,Forward
+4.59,0.379,Open,1.334,Forward
+4.61,0.379,Open,1.505,Looking Right
+4.62,0.374,Open,1.72,Looking Right
+4.64,0.364,Open,2.141,Looking Right
+4.66,0.32,Open,2.673,Looking Right
+4.67,0.342,Open,2.776,Looking Right
+4.69,0.363,Open,2.951,Looking Right
+4.7,0.353,Open,2.89,Looking Right
+4.71,0.35,Open,2.699,Looking Right
+4.73,0.212,Closed (Danger),2.537,Looking Right
+4.75,0.19,Closed (Danger),2.039,Looking Right
+4.76,0.138,Closed (Danger),1.593,Looking Right
+4.78,0.293,Open,1.201,Forward
+4.79,0.318,Open,0.868,Forward
+4.81,0.334,Open,0.747,Forward
+4.83,0.268,Open,0.665,Forward
+4.84,0.276,Open,0.562,Looking Left
+4.86,0.345,Open,0.506,Looking Left
+4.87,0.375,Open,0.403,Looking Left
+4.89,0.389,Open,0.337,Looking Left
+4.91,0.414,Open,0.259,Looking Left
+4.92,0.421,Open,0.215,Looking Left
+4.94,0.457,Open,0.143,Looking Left
+4.95,0.403,Open,0.099,Looking Left
+4.97,0.415,Open,0.094,Looking Left
+4.98,0.451,Open,0.102,Looking Left
+5.0,0.516,Open,0.119,Looking Left
+5.01,0.502,Open,0.144,Looking Left
+5.03,0.461,Open,0.144,Looking Left
+5.04,0.492,Open,0.198,Looking Left
+5.06,0.629,Open,0.2,Looking Left
+5.08,0.0,Open,1.0,Forward
+5.1,0.0,Open,1.0,Forward
+5.11,0.0,Open,1.0,Forward
+5.13,0.0,Open,1.0,Forward
+5.14,0.0,Open,1.0,Forward
+5.16,0.0,Open,1.0,Forward
+5.17,0.0,Open,1.0,Forward
+5.19,0.0,Open,1.0,Forward
+5.2,0.0,Open,1.0,Forward
+5.22,0.0,Open,1.0,Forward
+5.23,0.0,Open,1.0,Forward
+5.25,0.0,Open,1.0,Forward
+5.26,0.702,Open,0.247,Looking Left
+5.28,0.707,Open,0.162,Looking Left
+5.3,0.612,Open,0.117,Looking Left
+5.31,0.405,Open,0.228,Looking Left
+5.32,0.439,Open,0.311,Looking Left
+5.34,0.402,Open,0.468,Looking Left
+5.36,0.357,Open,0.563,Looking Left
+5.37,0.357,Open,0.707,Forward
+5.39,0.353,Open,0.859,Forward
+5.41,0.412,Open,0.963,Forward
+5.42,0.342,Open,1.095,Forward
+5.44,0.328,Open,1.319,Forward
+5.45,0.329,Open,1.553,Looking Right
+5.47,0.331,Open,2.035,Looking Right
+5.48,0.325,Open,2.355,Looking Right
+5.5,0.323,Open,2.468,Looking Right
+5.51,0.35,Open,2.41,Looking Right
+5.53,0.331,Open,2.094,Looking Right
+5.54,0.322,Open,1.793,Looking Right
+5.56,0.361,Open,1.629,Looking Right
+5.58,0.331,Open,1.536,Looking Right
+5.59,0.34,Open,1.434,Forward
+5.61,0.336,Open,1.458,Forward
+5.62,0.342,Open,1.435,Forward
+5.64,0.306,Open,1.346,Forward
+5.66,0.358,Open,1.205,Forward
+5.67,0.406,Open,0.968,Forward
+5.69,0.405,Open,0.717,Forward
+5.7,0.311,Open,0.65,Forward
+5.71,0.342,Open,0.544,Looking Left
+5.73,0.344,Open,0.514,Looking Left
+5.74,0.274,Open,0.545,Looking Left
+5.76,0.301,Open,0.575,Looking Left
+5.78,0.322,Open,0.438,Looking Left
+5.79,0.458,Open,0.413,Looking Left
+5.81,0.375,Open,0.383,Looking Left
+5.82,0.0,Open,1.0,Forward
+5.84,0.0,Open,1.0,Forward
+5.86,0.534,Open,0.186,Looking Left
+5.87,0.676,Open,0.163,Looking Left
+5.88,0.766,Open,0.07,Looking Left
+5.9,0.735,Open,0.025,Looking Left
+5.92,0.416,Open,0.244,Looking Left
+5.93,0.361,Open,0.377,Looking Left
+5.95,0.314,Open,0.574,Looking Left
+5.97,0.391,Open,0.736,Forward
+5.98,0.355,Open,0.879,Forward
+5.99,0.318,Open,1.005,Forward
+6.01,0.334,Open,1.092,Forward
+6.03,0.338,Open,1.129,Forward
+6.04,0.368,Open,1.145,Forward
+6.06,0.304,Open,1.161,Forward
+6.08,0.342,Open,1.129,Forward
+6.09,0.369,Open,0.977,Forward
+6.11,0.382,Open,0.789,Forward
+6.12,0.208,Closed (Danger),0.691,Forward
+6.13,0.329,Open,0.582,Looking Left
+6.15,0.331,Open,0.561,Looking Left
+6.16,0.391,Open,0.564,Looking Left
+6.18,0.298,Open,0.497,Looking Left
+6.2,0.394,Open,0.49,Looking Left
+6.21,0.424,Open,0.482,Looking Left
+6.22,0.422,Open,0.47,Looking Left
+6.24,0.459,Open,0.461,Looking Left
+6.25,0.429,Open,0.458,Looking Left
+6.27,0.436,Open,0.476,Looking Left
+6.29,0.502,Open,0.432,Looking Left
+6.3,0.489,Open,0.476,Looking Left
+6.32,0.579,Open,0.376,Looking Left
+6.33,0.513,Open,0.346,Looking Left
+6.35,0.439,Open,0.369,Looking Left
+6.37,0.459,Open,0.352,Looking Left
+6.38,0.377,Open,0.407,Looking Left
+6.4,0.381,Open,0.456,Looking Left
+6.42,0.406,Open,0.489,Looking Left
+6.43,0.31,Open,0.515,Looking Left
+6.44,0.315,Open,0.542,Looking Left
+6.46,0.319,Open,0.555,Looking Left
+6.47,0.298,Open,0.565,Looking Left
+6.49,0.308,Open,0.574,Looking Left
+6.5,0.285,Open,0.58,Looking Left
+6.51,0.323,Open,0.566,Looking Left
+6.52,0.306,Open,0.562,Looking Left
+6.54,0.324,Open,0.573,Looking Left
+6.54,0.318,Open,0.564,Looking Left
+6.55,0.33,Open,0.578,Looking Left
+6.57,0.325,Open,0.585,Looking Left
+6.58,0.304,Open,0.596,Looking Left
+6.6,0.308,Open,0.602,Forward
+6.62,0.256,Open,0.641,Forward
+6.63,0.291,Open,0.699,Forward
+6.65,0.288,Open,0.767,Forward
+6.66,0.341,Open,0.854,Forward
+6.68,0.366,Open,0.953,Forward
+6.69,0.332,Open,1.039,Forward
+6.71,0.352,Open,1.121,Forward
+6.72,0.367,Open,1.166,Forward
+6.74,0.351,Open,1.249,Forward
+6.75,0.386,Open,1.427,Forward
+6.77,0.367,Open,1.728,Looking Right
+6.79,0.399,Open,2.188,Looking Right
+6.8,0.374,Open,2.715,Looking Right
+6.82,0.429,Open,3.105,Looking Right
+6.83,0.41,Open,3.127,Looking Right
+6.85,0.358,Open,2.994,Looking Right
+6.86,0.378,Open,3.222,Looking Right
+6.88,0.382,Open,3.33,Looking Right
+6.9,0.375,Open,3.099,Looking Right
+6.91,0.385,Open,3.07,Looking Right
+6.93,0.395,Open,3.363,Looking Right
+6.94,0.395,Open,2.937,Looking Right
+6.96,0.383,Open,3.357,Looking Right
+6.97,0.336,Open,3.928,Looking Right
+6.99,0.387,Open,3.876,Looking Right
+7.0,0.406,Open,4.141,Looking Right
+7.02,0.41,Open,4.421,Looking Right
+7.04,0.44,Open,4.522,Looking Right
+7.05,0.422,Open,4.197,Looking Right
+7.06,0.44,Open,4.151,Looking Right
+7.07,0.415,Open,3.65,Looking Right
+7.08,0.435,Open,3.055,Looking Right
+7.1,0.424,Open,3.009,Looking Right
+7.11,0.436,Open,2.631,Looking Right
+7.13,0.424,Open,2.449,Looking Right
+7.14,0.389,Open,2.517,Looking Right
+7.16,0.383,Open,2.408,Looking Right
+7.18,0.377,Open,2.342,Looking Right
+7.19,0.389,Open,2.347,Looking Right
+7.21,0.44,Open,2.573,Looking Right
+7.22,0.308,Open,2.571,Looking Right
+7.24,0.152,Closed (Danger),2.091,Looking Right
+7.25,0.1,Closed (Danger),1.667,Looking Right
+7.27,0.373,Open,1.244,Forward
+7.29,0.39,Open,0.918,Forward
+7.3,0.418,Open,0.747,Forward
+7.32,0.438,Open,0.635,Forward
+7.33,0.387,Open,0.599,Looking Left
+7.35,0.404,Open,0.563,Looking Left
+7.36,0.396,Open,0.531,Looking Left
+7.38,0.387,Open,0.518,Looking Left
+7.39,0.418,Open,0.513,Looking Left
+7.41,0.441,Open,0.511,Looking Left
+7.42,0.45,Open,0.48,Looking Left
+7.44,0.465,Open,0.464,Looking Left
+7.46,0.429,Open,0.486,Looking Left
+7.46,0.436,Open,0.48,Looking Left
+7.47,0.46,Open,0.486,Looking Left
+7.49,0.436,Open,0.41,Looking Left
+7.5,0.443,Open,0.362,Looking Left
+7.52,0.445,Open,0.343,Looking Left
+7.53,0.506,Open,0.35,Looking Left
+7.65,0.44,Open,0.365,Looking Left
+7.75,0.425,Open,0.353,Looking Left
+7.76,0.461,Open,0.359,Looking Left
+7.77,0.508,Open,0.353,Looking Left
+7.78,0.441,Open,0.363,Looking Left
+7.8,0.439,Open,0.363,Looking Left
+7.82,0.429,Open,0.369,Looking Left
+7.83,0.414,Open,0.369,Looking Left
+7.83,0.412,Open,0.363,Looking Left
+7.85,0.426,Open,0.343,Looking Left
+7.86,0.45,Open,0.308,Looking Left
+7.88,0.47,Open,0.27,Looking Left
+7.89,0.527,Open,0.274,Looking Left
+7.91,0.503,Open,0.326,Looking Left
+7.92,0.468,Open,0.407,Looking Left
+7.94,0.431,Open,0.436,Looking Left
+7.96,0.458,Open,0.409,Looking Left
+7.97,0.468,Open,0.39,Looking Left
+7.98,0.495,Open,0.381,Looking Left
+7.99,0.474,Open,0.301,Looking Left
+8.0,0.533,Open,0.24,Looking Left
+8.02,0.472,Open,0.269,Looking Left
+8.03,0.426,Open,0.354,Looking Left
+8.05,0.458,Open,0.425,Looking Left
+8.06,0.341,Open,0.466,Looking Left
+8.07,0.401,Open,0.472,Looking Left
+8.07,0.357,Open,0.479,Looking Left
+8.08,0.266,Open,0.459,Looking Left
+8.1,0.276,Open,0.429,Looking Left
+8.11,0.343,Open,0.44,Looking Left
+8.13,0.349,Open,0.438,Looking Left
+8.14,0.4,Open,0.41,Looking Left
+8.16,0.426,Open,0.398,Looking Left
+8.17,0.478,Open,0.374,Looking Left
+8.19,0.575,Open,0.33,Looking Left
+8.2,0.658,Open,0.236,Looking Left
+8.22,0.659,Open,0.2,Looking Left
+8.24,0.749,Open,0.172,Looking Left
+8.25,0.68,Open,0.239,Looking Left
+8.27,0.838,Open,0.291,Looking Left
+8.28,0.805,Open,0.309,Looking Left
+8.3,1.074,Open,0.303,Looking Left
+8.31,0.859,Open,0.281,Looking Left
+8.33,0.531,Open,0.197,Looking Left
+8.34,0.658,Open,0.201,Looking Left
+8.36,0.52,Open,0.228,Looking Left
+8.37,0.458,Open,0.223,Looking Left
+8.39,0.415,Open,0.268,Looking Left
+8.41,0.481,Open,0.276,Looking Left
+8.42,0.434,Open,0.345,Looking Left
+8.44,0.35,Open,0.426,Looking Left
+8.44,0.31,Open,0.454,Looking Left
+8.45,0.388,Open,0.469,Looking Left
+8.47,0.261,Open,0.509,Looking Left
+8.48,0.347,Open,0.512,Looking Left
+8.5,0.262,Open,0.547,Looking Left
+8.51,0.291,Open,0.533,Looking Left
+8.53,0.237,Closed (Danger),0.533,Looking Left
+8.55,0.3,Open,0.538,Looking Left
+8.56,0.207,Closed (Danger),0.539,Looking Left
+8.58,0.24,Closed (Danger),0.539,Looking Left
+8.59,0.2,Closed (Danger),0.533,Looking Left
+8.61,0.366,Open,0.527,Looking Left
+8.62,0.362,Open,0.509,Looking Left
+8.64,0.353,Open,0.509,Looking Left
+8.65,0.412,Open,0.463,Looking Left
+8.67,0.374,Open,0.455,Looking Left
+8.69,0.368,Open,0.459,Looking Left
+8.7,0.391,Open,0.444,Looking Left
+8.72,0.399,Open,0.434,Looking Left
+8.73,0.482,Open,0.417,Looking Left
+8.75,0.455,Open,0.39,Looking Left
+8.76,0.438,Open,0.349,Looking Left
+8.78,0.489,Open,0.338,Looking Left
+8.79,0.411,Open,0.373,Looking Left
+8.81,0.338,Open,0.373,Looking Left
+8.83,0.358,Open,0.39,Looking Left
+8.84,0.36,Open,0.423,Looking Left
+8.86,0.405,Open,0.44,Looking Left
+8.87,0.387,Open,0.427,Looking Left
+8.89,0.402,Open,0.431,Looking Left
+8.9,0.397,Open,0.383,Looking Left
+8.92,0.398,Open,0.376,Looking Left
+8.94,0.427,Open,0.37,Looking Left
+8.95,0.409,Open,0.362,Looking Left
+8.97,0.389,Open,0.374,Looking Left
+8.98,0.378,Open,0.373,Looking Left
+9.0,0.378,Open,0.371,Looking Left
+9.01,0.404,Open,0.41,Looking Left
+9.03,0.395,Open,0.428,Looking Left
+9.04,0.401,Open,0.441,Looking Left
+9.06,0.307,Open,0.438,Looking Left
+9.07,0.365,Open,0.478,Looking Left
+9.09,0.261,Open,0.479,Looking Left
+9.1,0.275,Open,0.508,Looking Left
+9.12,0.252,Open,0.513,Looking Left
+9.14,0.264,Open,0.488,Looking Left
+9.15,0.269,Open,0.471,Looking Left
+9.17,0.343,Open,0.505,Looking Left
+9.17,0.303,Open,0.535,Looking Left
+9.18,0.307,Open,0.546,Looking Left
+9.2,0.305,Open,0.551,Looking Left
+9.21,0.278,Open,0.533,Looking Left
+9.23,0.308,Open,0.536,Looking Left
+9.25,0.246,Closed (Danger),0.531,Looking Left
+9.26,0.24,Closed (Danger),0.528,Looking Left
+9.28,0.233,Closed (Danger),0.512,Looking Left
+9.29,0.302,Open,0.5,Looking Left
+9.31,0.254,Open,0.509,Looking Left
+9.32,0.296,Open,0.505,Looking Left
+9.34,0.346,Open,0.488,Looking Left
+9.35,0.341,Open,0.499,Looking Left
+9.37,0.339,Open,0.517,Looking Left
+9.39,0.352,Open,0.536,Looking Left
+9.4,0.369,Open,0.545,Looking Left
+9.42,0.356,Open,0.561,Looking Left
